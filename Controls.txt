@@ -1,0 +1,101 @@
+FRONTIER  /  PROVINCES                                      Local sandbox
+Godot 4.8 • Linux x86-64 • OpenGL 3.3
+
+Extract the whole archive. Keep Frontier.pck beside the executable.
+Linux     Run ./Play.sh or ./Wayland.sh for native Wayland.
+          If needed, run chmod +x Play.sh Wayland.sh Frontier.x86_64
+Source    Import game/project.godot in Godot 4.8. The game loads
+          original models exported from Blender.
+Godot engine license and credits   https://godotengine.org/license/
+
+Enter starts or resumes a seed. Type a number or press N for another.
+There is no required route. On 814, try the windmill lift across the
+river, the outfitter east of the ridge or the warden 110 m north of
+the valley center. The map marks settlements in gold and bosses in red.
+
+H opens the in-game guide. Esc closes menus, releases look or cancels a plan.
+WASD move • Shift sprint • Space jump, hold while descending to glide
+C climb a nearby tree • Y dive • Space surface • E interact
+Swim away from shore to call your skiff with E. W/S thrust, A/D steer,
+E disembarks. E also opens house and mill menus and gathers timber and ore.
+
+V keeps the pointer visible. Right-drag to look, or hold the cursor near
+a side edge to turn. Esc releases. Arrow keys look and wheel sets distance.
+L or a click from normal play captures the mouse. While captured use left
+to strike, right to guard and middle to roll. In V use left, Q and middle.
+Z strikes, Q guards, X or Ctrl rolls. Guard just before impact to parry.
+F eats. I opens the pack. K opens crafting. Choose 4 for style, 5 for
+dye, 6 for field recipes. Survey a region's center on foot to learn gear.
+Boss sigils reduce attack, dodge or guard costs, heal or boost finishers.
+
+M opens the atlas. Wheel or +/- zooms, arrows pan, Space recenters.
+Click to pin a point or a destination. Right-click clears the pin.
+Tab shows contacts. PgUp/PgDn page destinations. Pins override cargo.
+
+B or [ ] cycles plans. T rotates. E places. PgUp/PgDn change elevation.
+P snaps to a level 4 m grid. In free building, place a deck, turn walls
+and a doorway around its edges, then add a roof at the same grid point.
+G toggles unlimited building. Otherwise pieces consume timber and
+outfitters teach signal towers and glider spires. Travel between towers
+with E. U refunds the newest nearby removable piece. An active public
+bridge stays in place. Gardens regrow daily. Shelters let you rest.
+
+R returns to the ridge. F7 toggles sound. F8 cycles High (100%), Balanced
+(85%, default), Performance (72%) and Low (55%). F2 saves and opens seeds.
+F5 saves during play. Autosave runs about every ten seconds of play.
+Saves use FrontierWilds_02 under ~/.local/share or %APPDATA%. Each seed
+has its own checksummed .sav and previous .bak. Keep both when copying.
+Provinces can resume previous Wilds worlds. Back up that folder before
+switching versions, since earlier builds cannot preserve new fields.
+The original FrontierFieldbook_01 worlds are separate. Q quits at seeds.
+
+PROVINCES
+Alt toggles sneaking. P outside building opens the wildlife guide. Use the
+arrows for regions. Approach a roe deer, pronghorn, chamois, mountain goat
+or moose with two meals and press 1. Use 2 to stay or follow, 3 to mount
+or dismount, Shift to gallop and 6 to release. 4 waves and 5 dances.
+Wolves watch and warn before chasing. Back away early to avoid a fight.
+E sits on a bench or bleacher. E, movement or Space gets you up.
+At the windmill, enter and inspect with E. Choose 3 to start the hoop
+course. Hold W and Space, aim through the rings and ride the blue lift.
+
+E at a trader opens the shop. 1–3 buy supplies, 4–6 sell and 7–9 buy
+scrolls. Stock refreshes daily. Also search survey caches with E.
+O opens scrolls. Left/right change pages. Press 1–4 to read a scroll
+permanently, then the same number to craft when you have the ingredients.
+J toggles your crafted lamp.
+Witnesses spread news of assaults. Expect patrols, fleeing workers and
+closed shops in that district. Approach a local and use E to make amends
+with payment, timber or four in-game hours of service.
+
+COMMANDS
+Press / during play. The slash is already there. Enter submits, Up and
+Down recall commands and Esc closes. Try these on a spare seed first.
+Commands change your actual world and autosave still applies.
+  /help                    /where                 /save
+  /time 18:30              /day 3                 /night
+  /weather storm           /weather rain          /weather clear
+  /weather auto            /tp market             /tp village
+  /tp ridge                /tp mill               /tp village
+  /tp Salt Quay            /tp pin                /tp 110 -220
+  /track giant scorpion    /build on              /build off
+Coordinates are east and south in metres, up to 50000 in either direction.
+Names search nearby towns, the starting region and visited destinations.
+Tracking marks a habitat. Time of day and weather influence sightings.
+
+ANDROID
+Use landscape orientation. Tap Set out or Resume. Move the left stick
+to its rim to sprint. Drag the right side to turn and hold Jump to glide.
+Use changes with the target. Tap Menu for Save, Build, Actions, Workshop,
+quality or the console. Press Back to pause. Old saves remain on device.
+The grass, villages and weather need a capable 3D driver.
+
+VILLAGE TOUR
+For these five stops use seed 814. Select / and type the remainder.
+Saffron Downs     /tp -1980 999
+Blueglass Fen     /tp -1870 119
+Cinder Orchard    /tp -1650 -431
+Cloudstep         /tp -990 229
+Pine March        /tp -1980 -211
+The valley has its own traditional towns. Look for a striped market
+awning in distant villages. Stand directly at a door to enter.

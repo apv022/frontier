@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#368b99"/><stop offset=".54" stop-color="#ffd88b"/><stop offset="1" stop-color="#d36645"/></linearGradient>
+</defs>
+<rect width="512" height="512" fill="#123c46"/>
+<circle cx="256" cy="256" r="209" fill="url(#dawn)" stroke="#ffcf7e" stroke-width="9"/>
+<circle cx="302" cy="199" r="66" fill="#fff7cb"/>
+<path fill="#aa6653" d="M62 281L156 192L214 254L262 221L316 249L363 183L449 279L401 352L122 365Z"/>
+<path fill="#235362" d="M63 305L209 129L365 301L410 272L451 309Q405 456 256 459Q113 459 63 305Z"/>
+<path fill="#fff3c8" d="M138 214L209 129L290 218L227 189L209 215L191 184Z"/>
+<path fill="#eb973f" d="M97 321Q302 275 413 324Q223 335 278 353Q347 375 315 411H177Q332 388 218 356Q157 336 285 314Z"/>
+<path fill="#123c46" d="M102 383L154 287L128 293L169 226L202 287L181 284L214 355L191 346L213 415Z"/>
+<path fill="#ffdc86" d="M256 18L276 77L256 98L236 77ZM256 494L276 435L256 414L236 435Z"/>
+</svg>
